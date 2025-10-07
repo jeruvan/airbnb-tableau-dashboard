@@ -3,7 +3,7 @@
 **Objective:** Analyse listings and revenue/price trends to help hosts and platforms understand supply, demand, and top-performing areas.
 
 ## 🔍 Highlights
-- KPIs: Active listings, Occupancy proxy, Avg. Price, Est. Revenue
+- KPIs: Active listings, Occupancy proxy, Avg. Price, Est. Revenue 
 - Visuals: Map by neighbourhood, Price vs. Beds, Monthly trend
 - Calculations: Parameter-driven filters, LOD-style aggregates where needed
 - Dashboard: 1-page executive view with interactive filters
