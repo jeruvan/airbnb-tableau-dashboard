@@ -14,14 +14,7 @@
 
 ## ▶️ How to open
 - Open the `.twb` in **Tableau Desktop**.
-- If prompts for data, point to the dataset you used (or a public InsideAirbnb dataset).
-
-## 🌐 Share (optional)
-- Publish to **Tableau Public**, then add the link near the top of this README.
 
 ## 🧠 Skills Demonstrated
 Data prep in Tableau, calculated fields, actions/parameters, dashboard composition, business insight framing.
 
-## 📸 Screenshots (placeholders)
-- `assets/dashboard.png`
-- `assets/map.png`
